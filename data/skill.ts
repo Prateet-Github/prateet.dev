@@ -15,6 +15,7 @@ import {
   SiTailwindcss,
   SiDocker,
   SiMongodb,
+  SiFastapi,
   SiExpress,
   SiRedis,
   SiPostgresql,
@@ -44,7 +45,7 @@ export const skillCategories = [
       { name: "Go", icon: SiGo },
       { name: "TypeScript", icon: SiTypescript },
       { name: "JavaScript", icon: SiJavascript },
-      { name: "Lua", icon: SiLua },
+      { name: "Python", icon: SiPython },
       { name: "HTML5", icon: FaHtml5 },
       { name: "CSS3", icon: FaCss3Alt },
     ],
@@ -53,9 +54,10 @@ export const skillCategories = [
   {
     category: "Frameworks & Libraries",
     skills: [
+      { name: "Node.js", icon: FaNodeJs },
+      { name: "FastAPI", icon: SiFastapi },
       { name: "React", icon: FaReact },
       { name: "Next.js", icon: SiNextdotjs },
-      { name: "Node.js", icon: FaNodeJs },
       { name: "Gin", icon: SiGin },
       { name: "gRPC", icon: FaCode },
       { name: "Express.js", icon: SiExpress },
@@ -63,9 +65,7 @@ export const skillCategories = [
       { name: "TanStack Query", icon: FaCode },
       { name: "Redux Toolkit", icon: SiRedux },
       { name: "Tailwind CSS", icon: SiTailwindcss },
-      { name: "Socket.IO", icon: SiSocketdotio },
       { name: "WebRTC", icon: SiWebrtc },
-
     ],
   },
 
