@@ -42,12 +42,11 @@ const Hero = () => {
           >
             I&apos;m a Software Engineer and I primarily work with{" "}
             <span className="font-medium text-green-500">
-              Go, TypeScript and Node.js
+              Go, TypeScript and Python
             </span>
             , with a strong interest in{" "}
             <span className="font-medium text-green-500">
-              backend engineering, distributed systems and full-stack
-              development
+              backend engineering & systems, full-stack & AI powered applications
             </span>
             .
           </p>
