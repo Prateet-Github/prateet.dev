@@ -46,8 +46,8 @@ export const skillCategories = [
       { name: "TypeScript", icon: SiTypescript },
       { name: "JavaScript", icon: SiJavascript },
       { name: "Python", icon: SiPython },
-      { name: "HTML5", icon: FaHtml5 },
-      { name: "CSS3", icon: FaCss3Alt },
+      // { name: "HTML5", icon: FaHtml5 },
+      // { name: "CSS3", icon: FaCss3Alt },
     ],
   },
 
@@ -70,15 +70,13 @@ export const skillCategories = [
   },
 
   {
-    category: "Databases & Storage",
+    category: "Databases",
     skills: [
       { name: "PostgreSQL", icon: SiPostgresql },
+      { name: "SQLite", icon: SiSqlite },
       { name: "MongoDB", icon: SiMongodb },
       { name: "Redis", icon: SiRedis },
-      { name: "SQLite", icon: SiSqlite },
       { name: "Bbolt", icon: FaBolt },
-      { name: "AWS S3", icon: SiAmazon },
-
     ],
   },
 
@@ -86,6 +84,7 @@ export const skillCategories = [
     category: "DevOps, Tools & Messaging",
     skills: [
       { name: "Docker", icon: SiDocker },
+      { name: "AWS", icon: SiAmazon },
       { name: "CI/CD", icon: SiGithubactions },
       { name: "Git", icon: SiGit },
       { name: "Nginx", icon: SiNginx },
