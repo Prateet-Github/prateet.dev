@@ -1,19 +1,19 @@
 export const projects = [
-  {
-    title: "FlowQ: Job Queue",
-    description:
-      "A Redis backed job queue in Go with crash recovery and batched pipelined processing.",
-    tech: [
-      "Go",
-      "Redis",
-      "Lua",
-      "Docker"
-    ],
-    live: null,
-    repo: "https://github.com/Prateet-Github/flowq",
-    image: "/flowq.png",
-    npm: null,
-  },
+  // {
+  //   title: "FlowQ: Job Queue",
+  //   description:
+  //     "A Redis backed job queue in Go with crash recovery and batched pipelined processing.",
+  //   tech: [
+  //     "Go",
+  //     "Redis",
+  //     "Lua",
+  //     "Docker"
+  //   ],
+  //   live: null,
+  //   repo: "https://github.com/Prateet-Github/flowq",
+  //   image: "/flowq.png",
+  //   npm: null,
+  // },
   {
 
     title: "Bifrost: Search Engine",
@@ -101,6 +101,24 @@ export const projects = [
     live: null,
     repo: "https://github.com/Prateet-Github/payment-service",
     image: "/payment.png",
+    npm: null,
+  },
+  {
+    title: "Getin: Ticket Booking Service",
+    description:
+      "A high performance ticket booking service with database transactions, optimistic locking, and asynchronous job processing for concurrent bookings.",
+    tech: [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "SQLAlchemy",
+      "Redis",
+      "Celery",
+      "Stripe",
+    ],
+    live: null,
+    repo: "https://github.com/Prateet-Github/getin",
+    image: "/getin.png",
     npm: null,
   },
 ];
